@@ -1,0 +1,40 @@
+*{
+    font-family: cursive;
+}
+body{
+    font-family:cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    border:2px solid black;
+    border-radius:20px;
+    width:450px;
+    text-align:center;
+    padding:20px;
+}
+
+
+
+button{
+    margin: 3px;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+}
+#lapBox{
+    border: 2px solid black;
+    border-radius: 20px;
+    height: 150px;
+    overflow-y:auto;
+    margin-top:20px;
+    padding:10px;
+}
+li{
+    list-style:none;
+    padding:5px;
+}
